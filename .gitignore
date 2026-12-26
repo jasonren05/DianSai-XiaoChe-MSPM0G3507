@@ -1,0 +1,15 @@
+**/Debug/
+**/Release/
+**/.metadata/
+**/.theia/
+**/.vscode/
+**/.clangd/
+**/__pycache__/
+tools/rebuild/
+*.out
+*.map
+*.obj
+*.o
+*.pyc
+.DS_Store
+Thumbs.db

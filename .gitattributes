@@ -1,0 +1,8 @@
+* text=auto
+*.epro2 binary
+*.zip binary
+*.png binary
+*.csv -text
+*.c -text
+*.h -text
+*.syscfg -text
